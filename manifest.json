@@ -6,9 +6,8 @@
   "permissions": ["storage"],
   "content_scripts": [
     {
-      "matches": ["https://*://*", "https://*.google.lk/*"],
+      "matches": ["https://google.com*"],
       "js": ["content.js"]
     }
   ]
 }
-
